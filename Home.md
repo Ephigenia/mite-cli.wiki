@@ -23,7 +23,7 @@
 - [ ] csv export of results (`--format=<name>`)
 - [ ] support (group_by)(https://mite.yo.lk/api/zeiten.html#list-grouped) parameter in `npm list`
 - [ ] csv+grouping to generate csv for invoice tables: `npm list last_month --project 12334 --format=csv --billable=true --group_by=service` which generates a CSV
-- [ ] use [autocomplete](https://github.com/mokkabonna/inquirer-autocomplete-prompt) for selecting services and projects to support search by entering keyboard
+- [ ] use [autocomplete](https://github.com/mokkabonna/inquirer-autocomplete-prompt) for selecting services and projects to support search by entering keyboard
 - [ ] create some tests where possible
 - [ ] start time entries with command line arguments like `mite new <note> <project> <service>`
 - [ ] auto-completion for "new"
