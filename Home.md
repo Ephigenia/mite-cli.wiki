@@ -18,4 +18,5 @@ Welcome to the mite-cli wiki!
 - [ ] csv export of results (`--format=<name>`)
 - [ ] mite list alternative output format, f.e. JSON
 - [ ] support (group_by)(https://mite.yo.lk/api/zeiten.html#list-grouped) parameter in `npm list`
-- [ ] csv+grouping to generate csv for invoice tables: `npm list last_month --project 12334 --format=csv --billable=true --group_by=service` which generates a CSV
+- [ ] csv+grouping to generate csv for invoice tables: `npm list last_month --project 12334 --format=csv --billable=true --group_by=service` which generates a CSV
+- [ ] `mite delete <entryId>` delete a specific entry
