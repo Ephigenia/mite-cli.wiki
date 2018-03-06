@@ -1,10 +1,10 @@
 # Allready Done (next release)
 
 - [x] make it possible to leave out "project" and "service" if no one applies
+- [x] `mite delete <entryId>` delete a specific entry
 
 # Ideas coming up next
 
-- [ ] `mite delete <entryId>` delete a specific entry
 - [ ] mite list `--user-id` for filtering for time entries by specific users
 - [ ] mite list `--from <date> --to <date>`
 - [ ] list user accounts
