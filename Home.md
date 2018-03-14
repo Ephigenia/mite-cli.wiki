@@ -1,4 +1,4 @@
-# Allready Done (next release)
+# Done
 
 - [x] make it possible to leave out "project" and "service" if no one applies
 - [x] `mite delete <entryId>` delete a specific entry
@@ -6,6 +6,8 @@
 - [x] mite list `--tracking=true|false`
 - [x] mite list `--user-id` for filtering for time entries by specific users
 - [x] list, filter, search & sort user accounts
+
+# Allready Done (branch "develop")
 
 # Ideas coming up next
 
