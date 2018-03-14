@@ -4,19 +4,18 @@
 - [x] `mite delete <entryId>` delete a specific entry
 - [x] mite list `--from <date> --to <date>`
 - [x] mite list `--tracking=true|false`
+- [x] mite list `--user-id` for filtering for time entries by specific users
+- [x] list, filter, search & sort user accounts
 
 # Ideas coming up next
 
-- [ ] mite list shows user id/name of the user who created the time entry
-- [ ] mite list `--user-id` for filtering for time entries by specific users
-- [ ] list user accounts
 - [ ] list Projects (`mite projects`)
 - [ ] search Projects (`mite projects -s`)
 - [ ] list clients (`mite clients`)
 - [ ] search clients (`mite clients -s`)
 - [ ] list services (`mite services`)
 - [ ] search services (`mite services -s`)
-- [ ] multi-client api keys for accessing more than one client
+- [ ] mite list shows user id/name of the user who created the time entry
 
 # Ideas (ordered by priority)
 
@@ -29,3 +28,4 @@
 - [ ] start time entries with command line arguments like `mite new <note> <project> <service>`
 - [ ] auto-completion for "new"
 - [ ] auto-completion for "list"
+- [ ] multi-client api keys for accessing more than one client
