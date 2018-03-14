@@ -7,7 +7,9 @@
 - [x] mite list `--user-id` for filtering for time entries by specific users
 - [x] list, filter, search & sort user accounts
 
-# Allready Done (branch "develop")
+# Already Done (branch "develop")
+
+tbd
 
 # Ideas coming up next
 
