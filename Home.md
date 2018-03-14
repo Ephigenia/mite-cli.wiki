@@ -16,6 +16,7 @@
 - [ ] search clients (`mite clients -s`)
 - [ ] list services (`mite services`)
 - [ ] search services (`mite services -s`)
+- [ ] multi-client api keys for accessing more than one client
 
 # Ideas (ordered by priority)
 
