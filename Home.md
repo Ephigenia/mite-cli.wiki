@@ -6,6 +6,12 @@
 - [x] mite list `--tracking=true|false`
 - [x] mite list `--user-id` for filtering for time entries by specific users
 - [x] list, filter, search & sort user accounts
+- [x] list Projects (`mite projects`)
+- [x] search Projects (`mite projects --search`)
+- [x] list clients (`mite customers`)
+- [x] search clients (`mite customers --search`)
+- [x] list services (`mite services`)
+- [x] search services (`mite services --search`)
 
 # Already Done (branch "develop")
 
@@ -13,12 +19,6 @@ tbd
 
 # Ideas coming up next
 
-- [ ] list Projects (`mite projects`)
-- [ ] search Projects (`mite projects -s`)
-- [ ] list clients (`mite clients`)
-- [ ] search clients (`mite clients -s`)
-- [ ] list services (`mite services`)
-- [ ] search services (`mite services -s`)
 - [ ] mite list shows user id/name of the user who created the time entry
 
 # Ideas (ordered by priority)
