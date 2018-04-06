@@ -14,6 +14,9 @@ Things that have been done and are (maybe) merged with development which contain
 - [x] search clients (`mite customers --search`)
 - [x] list services (`mite services`)
 - [x] search services (`mite services --search`)
+- [x] amend/reword the currently running time entry (`mite amend`)
+- [x] amend/reword in $EDITOR (`mite amend --editor`)
+- [x] (group_by)(https://mite.yo.lk/api/zeiten.html#list-grouped) support for `mite list`
 
 # Ideas coming up next
 
@@ -23,7 +26,6 @@ Ordered by possible priority. Some features need a more detailed description.
 - close / unclose multiple filtered entries  
   Close all entries matching a query from a specific project: `mite close --project_id 2131 --search Fahrt`
   Close all entries when month is over of bill is created `mite close last_month`
-- (group_by)(https://mite.yo.lk/api/zeiten.html#list-grouped) support for `mite list`
 - alternative output format: csv
 - alternative output format: csv + grouping for export in tables for billing.
   ```
