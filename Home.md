@@ -22,6 +22,7 @@ Things that have been done and are (maybe) merged with development which contain
 
 Ordered by possible priority. Some features need a more detailed description.
 
+- support for from-to of time entries 
 - mite list shows user id/name of the user who created the time entry
 - close / unclose multiple filtered entries  
   Close all entries matching a query from a specific project: `mite close --project_id 2131 --search Fahrt`
