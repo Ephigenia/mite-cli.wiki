@@ -29,6 +29,7 @@ Ordered by possible priority. Some features need a more detailed description.
 
 - create/start time entries with command line arguments  
   like `mite new <note> <project> <service>`
+- find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
 - lock/unlock single entry f.e. `mite lock/unlock <id>`
 - lock/unlock by time-frame f.e. `mite lock <time-frame>` just like `list`?
 - lock/unlock multiple filtered entries  
