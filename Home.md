@@ -29,18 +29,11 @@ Ordered by possible priority. Some features need a more detailed description.
 
 - create/start time entries with command line arguments  
   like `mite new <note> <project> <service>`
-- close / unclose multiple filtered entries  
-  Close all entries matching a query from a specific project: `mite close --project_id 2131 --search Fahrt`
-  Close all entries when month is over of bill is created `mite close last_month`
+- lock/unlock single entry f.e. `mite lock/unlock <id>`
+- lock/unlock by time-frame f.e. `mite lock <time-frame>` just like `list`?
+- lock/unlock multiple filtered entries  
+  lock all entries matching a query from a specific project: `mite lock --project_id 2131 --search Fahrt`
+  lock all entries when month is over of bill is created `mite lock last_month`
 - [autocompletion](https://github.com/mokkabonna/inquirer-autocomplete-prompt) for selecting services and projects to support search by entering keyboard
 - multi-client support with multiple api keys setup  
   add cli argument for selecting which to access f.e. `--client <default|name>`
-- alternative output format: csv + grouping for export in tables for billing.
-  ```
-  mite list last_month --project 12334 --format=csv --billable=true --group_by=service
-  ```
-  generates a csv output:
-  ```
-  service,description,amount,price,sum
-  <service-name>,<notes.join(',')>,<duration>,<single-price>,<total-price>
-  ```
