@@ -22,13 +22,13 @@ Things that have been done and are (maybe) merged with development which contain
 - [x] alternative output format: csv, use `mite list --format=csv` or `mite projects --format=csv`
 - [x] csv export of results (`--format=<name>`)
 - [x] csv+grouping to generate csv for invoice tables:  which generates a CSV
+- [x] create/start time entries with command line arguments  
+  like `mite new <note> <project> <service>`
 
 # Ideas coming up next
 
 Ordered by possible priority. Some features need a more detailed description.
 
-- create/start time entries with command line arguments  
-  like `mite new <note> <project> <service>`
 - find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
 - lock/unlock single entry f.e. `mite lock/unlock <id>`
 - lock/unlock by time-frame f.e. `mite lock <time-frame>` just like `list`?
@@ -37,4 +37,3 @@ Ordered by possible priority. Some features need a more detailed description.
   lock all entries when month is over of bill is created `mite lock last_month`
 - [autocompletion](https://github.com/mokkabonna/inquirer-autocomplete-prompt) for selecting services and projects to support search by entering keyboard
 - multi-client support with multiple api keys setup  
-  add cli argument for selecting which to access f.e. `--client <default|name>`
