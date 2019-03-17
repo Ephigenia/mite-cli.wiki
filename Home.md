@@ -29,11 +29,12 @@ Things that have been done and are (maybe) merged with development which contain
 
 Ordered by possible priority. Some features need a more detailed description.
 
+- ability to sort in the reversed direction, either with "-<column-name>" or "--sort-reversed" … though the "-"-notation would have more flexibility in it
 - find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
 - lock/unlock single entry f.e. `mite lock/unlock <id>`
 - lock/unlock by time-frame f.e. `mite lock <time-frame>` just like `list`?
 - lock/unlock multiple filtered entries  
   lock all entries matching a query from a specific project: `mite lock --project_id 2131 --search Fahrt`
-  lock all entries when month is over of bill is created `mite lock last_month`
+  lock all entries when a month is over of bill is created `mite lock last_month`
 - [autocompletion](https://github.com/mokkabonna/inquirer-autocomplete-prompt) for selecting services and projects to support search by entering keyboard
-- multi-client support with multiple api keys setup  
+- multi-client support with multiple API keys setup  
