@@ -37,4 +37,5 @@ Ordered by possible priority. Some features need a more detailed description.
   lock all entries matching a query from a specific project: `mite lock --project_id 2131 --search Fahrt`
   lock all entries when a month is over of bill is created `mite lock last_month`
 - [autocompletion](https://github.com/mokkabonna/inquirer-autocomplete-prompt) for selecting services and projects to support search by entering keyboard
+- config option which makes the highlight of specific parts of notes configurable, like the JIRA or github key highlighting
 - multi-client support with multiple API keys setup  
