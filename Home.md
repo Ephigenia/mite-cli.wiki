@@ -25,6 +25,10 @@ Things that have been done and are (maybe) merged with development which contain
 - [x] create/start time entries with command line arguments  
   like `mite new <note> <project> <service>`
 
+# in progress
+
+- [auto-completion for cli](https://github.com/Ephigenia/mite-cli/tree/feat-cli-autocomplete)
+
 # Ideas coming up next
 
 Ordered by possible priority. Some features need a more detailed description.
