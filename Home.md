@@ -33,6 +33,11 @@ Things that have been done and are (maybe) merged with development which contain
 
 Ordered by possible priority. Some features need a more detailed description.
 
+- mite project archive <id>
+- mite project unarchive <id>
+- mite customer archive <id>
+- mite customer unarchive <id>
+
 - ability to sort in the reversed direction, either with "-<column-name>" or "--sort-reversed" … though the "-"-notation would have more flexibility in it
 - find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
 - lock/unlock single entry f.e. `mite lock/unlock <id>`
