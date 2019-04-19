@@ -2,7 +2,7 @@
 
 Features / Fixes beeing in progress. Please check list of [Pull-Requests](https://github.com/Ephigenia/mite-cli/pulls) for feature beeing in progress and not listed here.
 
-Features allready beeing merged for the next release can be found in the "development" branch.
+Features already being merged for the next release can be found in the "development" branch.
 
 - [auto-completion for cli](https://github.com/Ephigenia/mite-cli/tree/feat-cli-autocomplete)
 
@@ -11,7 +11,7 @@ Features allready beeing merged for the next release can be found in the "develo
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
 - mite config
-  - default output format, defaults to `table`
+  - default output format defaults to `table`
   - highlighting rules (replacing the static JIRA and github highlighting)
 - sort in the reversed direction, f.e. `mite --sort -id`
 - sort using multiple fields, f.e. `mite projects --sort -hourly_rate,budget
@@ -33,4 +33,4 @@ Ideas for new features. Not ordered by priority. Features which are in developme
 
 # Done
 
-Please check development branch for features added for the next release and are in testing phase. Also check the [releases](https://github.com/Ephigenia/mite-cli/releases) list or the [CHANGELOG|https://github.com/Ephigenia/mite-cli/blob/master/CHANGELOG.md] for version history.
+Please check the development branch for features added for the next release and are in the testing phase. Also, check the [releases](https://github.com/Ephigenia/mite-cli/releases) list or the [CHANGELOG](https://github.com/Ephigenia/mite-cli/blob/master/CHANGELOG.md) for version history.
