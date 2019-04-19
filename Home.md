@@ -13,7 +13,6 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
 - mite config
-  - default output format defaults to `table`
   - highlighting rules (replacing the static JIRA and github highlighting)
 - sort in the reversed direction, f.e. `mite --sort-direction asc|desc`, some of the API methods provide a `direction` parameter for sorting in another direction though sorting could also be done on the client side …
 - multi-client support with multiple API keys setup  
