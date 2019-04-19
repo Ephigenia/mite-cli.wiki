@@ -33,6 +33,7 @@ Things that have been done and are (maybe) merged with development which contain
 
 Ordered by possible priority. Some features need a more detailed description.
 
+- nite config default output format
 - mite project archive <id>
 - mite project unarchive <id>
 - mite customer archive <id>
