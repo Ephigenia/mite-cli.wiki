@@ -23,10 +23,8 @@ Ideas for new features. Not ordered by priority. Features which are in developme
   - `mite customer archive <id>`
   - `mite customer unarchive <id>`
 - lock/unlock time-entries
-  - `mite lock/unlock <id|time-period>`
-  - lock/unlock by time-frame f.e. `mite lock <time-frame>` just like `list`?
-  - lock/unlock multiple filtered entries
-  - lock all entries matching a query, f.e. `mite lock --project_id 2131 --search Fahrt`
+  - `mite lock/unlock <id>`
+  - lock/unlock by time-frame or filter - can be done by piping results of `mite list` into `mite lock`
 - [autocompletion](https://github.com/mokkabonna/inquirer-autocomplete-prompt) for selecting services and projects to support search by entering keyboard
 - multi-client support with multiple API keys setup  
 - find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
