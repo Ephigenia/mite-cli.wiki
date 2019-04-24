@@ -12,8 +12,13 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
+- read currency Code from account
+- add currency as extra column
 - mite config
   - highlighting rules (replacing the static JIRA and github highlighting)
-- sort in the reversed direction, f.e. `mite --sort-direction asc|desc`, some of the API methods provide a `direction` parameter for sorting in another direction though sorting could also be done on the client side …
+- sort in the reversed direction, f.e. `mite --sort-direction asc|desc`, entries list of the API methods provide a `direction` parameter for sorting in another direction though sorting could also be done on the client side …
+- add client side sorting
+    - sort by multiple fields
+    - define reverse order with „-„ in front of attribute
 - multi-client support with multiple API keys setup  
 - find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
