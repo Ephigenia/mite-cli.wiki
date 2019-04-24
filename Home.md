@@ -12,10 +12,9 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
-- read currency Code from account
-- add currency as extra column
-- mite config
-  - highlighting rules (replacing the static JIRA and github highlighting)
+- currency code
+  - read from account info
+  - add as extra column
 - sort in the reversed direction, f.e. `mite --sort-direction asc|desc`, entries list of the API methods provide a `direction` parameter for sorting in another direction though sorting could also be done on the client side …
 - add client side sorting
     - sort by multiple fields
