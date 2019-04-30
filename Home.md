@@ -15,9 +15,6 @@ Ideas for new features. Not ordered by priority. Features which are in developme
 - currency code
   - read from account info
   - add as extra column
-- sort in the reversed direction, f.e. `mite --sort-direction asc|desc`, entries list of the API methods provide a `direction` parameter for sorting in another direction though sorting could also be done on the client side …
-- add client side sorting
-    - sort by multiple fields
-    - define reverse order with „-„ in front of attribute
 - multi-client support with multiple API keys setup  
+- `--columns` completion when there are already columns mentioned  
 - find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
