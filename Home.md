@@ -26,12 +26,14 @@ Ideas for new features. Not ordered by priority. Features which are in developme
 - ability to update time entries:
 	- mite amend --service_id --project_id --note
 - time zone support for localized date & times
-- column with trimmed notes?
+- a column which shows a trimmed version of "note"
 - refactoring
 	- unify same options in command definitions
 	- throw errors when in development mode
 	- missing argument/required refactoring
-	- use currency code from account info
+- account info
+        - use currency from account info
+        - use time zone from account info
 - multi-client support with multiple API keys setup  
 - `--columns` completion when there are already columns mentioned
 - find a way to limit table width to terminal width (current table library doesn’t have support for that), optional with `--width` option
