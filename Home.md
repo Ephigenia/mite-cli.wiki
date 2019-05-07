@@ -12,9 +12,26 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
-- currency code
-  - read from account info
-  - add as extra column
+- documentation
+	- add one or more animations that show mite-cli in action
+	- example for entry templates
+	- more example use cases from the real world
+- create things
+	- project
+	- user
+	- customer
+- mite-list
+	- filter by service <name>
+	- filter by project <name>
+- ability to update time entries:
+	- mite amend --service_id --project_id --note
+- time zone support for localized date & times
+- column with trimmed notes?
+- refactoring
+	- unify same options in command definitions
+	- throw errors when in development mode
+	- missing argument/required refactoring
+	- use currency code from account info
 - multi-client support with multiple API keys setup  
-- `--columns` completion when there are already columns mentioned  
-- find a way to show tables using terminal width (current table library doesn’t have support for that), optional with `--width` option
+- `--columns` completion when there are already columns mentioned
+- find a way to limit table width to terminal width (current table library doesn’t have support for that), optional with `--width` option
