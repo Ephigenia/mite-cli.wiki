@@ -32,9 +32,9 @@ Ideas for new features. Not ordered by priority. Features which are in developme
 - time zone support for localized date & times
 - a column which shows a trimmed version of "note"
 - refactoring
-	- unify same options in command definitions
-	- throw errors when in development mode
-	- missing argument/required refactoring
+	- ~unify same options in command definitions~
+	- ~throw errors when in development mode~
+	- ~missing argument/required refactoring~
 - account info
         - use currency from account info
         - use time zone from account info
