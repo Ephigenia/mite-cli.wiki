@@ -12,6 +12,8 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
+- config in `.config/mite-cli` or `$XDG_CONFIG_HOME`
+- use alternate config by `—-config <filename>`
 - normalize options with underscore to minus
 - documentation
 	- add one or more animations that show mite-cli in action
