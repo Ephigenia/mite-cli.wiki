@@ -12,7 +12,7 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 - [ ] documentation
 	- [ ] add one or more animations that show mite-cli in action
-	- [ ] more example use cases from the real world
+	- [ ] more example use cases from the real world	
 - [ ] create things
 	- [ ] project
 	- [ ] user
@@ -36,6 +36,7 @@ Ideas for new features. Not ordered by priority. Features which are in developme
 - [ ] mite-list
 	- [ ] filter by service <name>
 	- [ ] filter by project <name>
+	- [ ] optional colors for values above a specific value to highlight values which are very high an errerous?
 - [ ] time zone support for localized date & times
 - [ ] a column which shows a trimmed version of "note"
 - [ ] account info
