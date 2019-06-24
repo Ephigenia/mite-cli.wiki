@@ -20,10 +20,6 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 	- [x] unify same options in command definitions
 	- [x] throw errors when in development mode
 	- [x] missing argument/required refactoring
-    - [ ] negatable flags `billable`
-    - [ ] negatable flags `archvied`
-    - [ ] negatable flags `tracking`
-    - [ ] negatable flags `locked`
 - [x] add snyk
 - [x] normalize options with underscore to minus
 
