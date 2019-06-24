@@ -10,19 +10,20 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 # Roadmap to 1.0
 
-- [ ] documentation
-	- [ ] add one or more animations that show mite-cli in action
-	- [ ] more example use cases from the real world	
-- [ ] create things
-	- [ ] project
-	- [ ] user
-	- [ ] customer
+	- [X] more example use cases from the real world	
+- [x] create things
+	- [x] project
+	- [x] customer
 - [ ] ability to update time entries:
 	- [ ] mite amend --service_id --project_id --note
 - [ ] refactoring
 	- [x] unify same options in command definitions
 	- [x] throw errors when in development mode
 	- [x] missing argument/required refactoring
+    - [ ] negatable flags `billable`
+    - [ ] negatable flags `archvied`
+    - [ ] negatable flags `tracking`
+    - [ ] negatable flags `locked`
 - [x] add snyk
 - [x] normalize options with underscore to minus
 
@@ -30,6 +31,8 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
+- [ ] documentation
+	- [ ] add one or more animations that show mite-cli in action
 - [ ] config in `.config/mite-cli` or `$XDG_CONFIG_HOME`
 - [ ] use alternate config by `—-config <filename>`
 - [ ] multi-client support with multiple API keys setup (or `--config?`)
