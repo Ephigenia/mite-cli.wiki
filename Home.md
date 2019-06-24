@@ -10,7 +10,7 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 # Roadmap to 1.0
 
-	- [X] more example use cases from the real world	
+- [X] more example use cases from the real world	
 - [x] create things
 	- [x] project
 	- [x] customer
