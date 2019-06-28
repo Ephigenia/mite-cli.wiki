@@ -8,33 +8,20 @@ Check the [releases](https://github.com/Ephigenia/mite-cli/releases) list or the
 
 You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite-cli/pulls) for features and fixed which are not merged and in progress.
 
-# Roadmap to 1.0
-
-- [X] more example use cases from the real world	
-- [x] create things
-	- [x] project
-	- [x] customer
-- [ ] ability to update time entries:
-	- [ ] mite amend --service_id --project_id --note
-- [ ] refactoring
-	- [x] unify same options in command definitions
-	- [x] throw errors when in development mode
-	- [x] missing argument/required refactoring
-- [x] add snyk
-- [x] normalize options with underscore to minus
-
 # Ideas
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
+- [ ] change the amount of time tracked on a entry
+        `mite amend 123456 --minutes 21871`
 - [ ] documentation
 	- [ ] add one or more animations that show mite-cli in action
 - [ ] config in `.config/mite-cli` or `$XDG_CONFIG_HOME`
 - [ ] use alternate config by `—-config <filename>`
 - [ ] multi-client support with multiple API keys setup (or `--config?`)
 - [ ] mite-list
-	- [ ] filter by service <name>
-	- [ ] filter by project <name>
+	- [ ] filter by the service <name>
+	- [ ] filter by the project <name>
 	- [ ] optional colors for values above a specific value to highlight values which are very high an errerous?
 - [ ] time zone support for localized date & times
 - [ ] a column which shows a trimmed version of "note"
