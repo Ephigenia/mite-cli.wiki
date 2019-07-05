@@ -12,17 +12,17 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
-- [ ] change the amount of time tracked on a entry
-        `mite amend 123456 --minutes 21871`
+- [x] change the amount of time tracked on a entry
+        `mite amend 123456 --duration 21871`
 - [ ] documentation
 	- [ ] add one or more animations that show mite-cli in action
 - [ ] config in `.config/mite-cli` or `$XDG_CONFIG_HOME`
 - [ ] use alternate config by `—-config <filename>`
 - [ ] multi-client support with multiple API keys setup (or `--config?`)
-- [ ] mite-list
-	- [ ] filter by the service <name>
-	- [ ] filter by the project <name>
-	- [ ] optional colors for values above a specific value to highlight values which are very high an errerous?
+- [x] mite-list
+	- [x] ~filter by the service <name>~ not needed when using auto-commpletion
+	- [x] ~filter by the project <name>~ not needed when using auto-commpletion
+	- [x] optional colors for values above a specific value to highlight values which are very high an errerous?
 - [ ] time zone support for localized date & times
 - [ ] a column which shows a trimmed version of "note"
 - [ ] account info
