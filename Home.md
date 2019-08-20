@@ -24,6 +24,7 @@ Ideas for new features. Not ordered by priority. Features which are in developme
 	- [x] ~filter by the project <name>~ not needed when using auto-commpletion
 	- [x] optional colors for values above a specific value to highlight values which are very high an errerous?
 - [ ] time zone support for localized date & times
+- [ ] mite list --from <string> --to <string> with more flexibility like " 3 days" "+3 months" and then calculate the according param
 - [ ] a column which shows a trimmed version of "note"
 - [ ] account info
         - [ ] use currency from account info
