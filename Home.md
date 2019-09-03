@@ -12,6 +12,7 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
+- [ ] change date of single time entries ("move" them)
 - [ ] notification when there’s a newer mite-cli available?
 - [x] change the amount of time tracked on a entry
         `mite amend 123456 --duration 21871`
