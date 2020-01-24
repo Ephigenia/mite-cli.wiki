@@ -12,6 +12,7 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
+- [ ] tui-interface
 - [x] mite list -3days or similar for seeing last 3 days
 - [x] mite list friday calculates the date of "Last friday"
 - [ ] change date of single time entries ("move" them)
