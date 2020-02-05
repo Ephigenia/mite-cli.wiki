@@ -12,6 +12,8 @@ You can also check the list of [Pull-Requests](https://github.com/Ephigenia/mite
 
 Ideas for new features. Not ordered by priority. Features which are in development are linked to the Pull-Requests.
 
+- [ ] `mite new` supports using template variables like YYYY-MM-DD, PROJECT, SERVICE etc. to create templates for inputs
+- [ ] `mite new` returns id of the created entry to be able to run `mite amend --editor` on it
 - [ ] tui-interface
 - [x] mite list -3days or similar for seeing last 3 days
 - [x] mite list friday calculates the date of "Last friday"
