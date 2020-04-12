@@ -34,8 +34,8 @@ Ideas for new features. Not ordered by priority. Features which are in developme
 - [x] mite list --from <string> --to <string> with more flexibility like " 3 days" "+3 months" and then calculate the according param (added in >1.3.0)
 - [x] ~a column which shows a trimmed version of "note"~
 - [ ] account info
-        - [ ] use currency from account info
-        - [ ] use time zone from account info
+	- [ ] use currency from account info
+	- [ ] use time zone from account info
 - [ ] `--columns` completion when there are already columns mentioned
 - [ ] find a way to limit table width to terminal width (current table library doesn’t have support for that), optional with `--width` option
 - [ ] show budget usage in project list as extra column (similar to "report->project" in mite cli"
